@@ -1,5 +1,5 @@
 Project: InstaIntel - Instagram Engagement Analysis
-Developer: Varinda Bhatnagar
+Developer: Anmol
 
 HOW TO RUN:
 1. Install Python 3.10 or above
